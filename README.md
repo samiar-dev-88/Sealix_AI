@@ -1,2 +1,1 @@
-# Sealix-AI
-Coming soon...
+
